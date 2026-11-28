@@ -1,0 +1,24 @@
+# Amanat Digital Studio
+
+> We Build Digital Presence For Local Businesses. Amanat Digital Studio is a digital service provider based in Quetta, Balochistan, Pakistan, serving clients worldwide online.
+
+## Services
+
+- Portfolio Websites: fast, mobile-first websites for businesses and professionals that show their work and make it effortless for customers to contact them.
+- Landing Pages: high-converting single-focus pages for a product, offer or campaign.
+- QR Digital Menus: scan-to-open digital menus for hotels and restaurants. No app needed; prices can be updated anytime with no reprinting.
+- Mobile Software Repair: mobile unlocking and flashing, in Quetta or fully remote, with clear guidance before, during and after the job.
+- SEO Services: local SEO (show up in your own city first) and global SEO for services delivered online.
+
+## How ordering works
+
+Each service on the website has its own order box. Fill in the box and tap send — WhatsApp opens with the order written and ready to send to the studio. Scope and price are agreed before work begins.
+
+## Key pages
+
+- Homepage and all services: https://amanat-digital-studio.vercel.app/
+- Sitemap: https://amanat-digital-studio.vercel.app/sitemap.xml
+
+## Location
+
+Quetta, Balochistan, Pakistan. Services are delivered online to clients worldwide.
