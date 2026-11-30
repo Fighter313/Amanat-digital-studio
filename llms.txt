@@ -16,7 +16,11 @@ Each service on the website has its own order box. Fill in the box and tap send 
 
 ## Key pages
 
-- Homepage and all services: https://amanat-digital-studio.vercel.app/
+- Homepage: https://amanat-digital-studio.vercel.app/
+- Websites & Landing Pages: https://amanat-digital-studio.vercel.app/websites
+- QR Digital Menus: https://amanat-digital-studio.vercel.app/qr-menus
+- SEO Services: https://amanat-digital-studio.vercel.app/seo
+- Mobile Software Repair: https://amanat-digital-studio.vercel.app/mobile-repair
 - Sitemap: https://amanat-digital-studio.vercel.app/sitemap.xml
 
 ## Location
